@@ -12,7 +12,7 @@
     "truncation",
     "agent"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Rina",
   "type": "module",
   "main": "lib/index.js",

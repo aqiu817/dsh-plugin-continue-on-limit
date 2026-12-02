@@ -16,7 +16,7 @@ DeepSeek Harness 宿主侧插件：监听 `turn/end` 的 `max-tokens` 结束原�
 > 61 tests on bare `node`.
 
 [![npm](https://img.shields.io/npm/v/dsh-plugin-continue-on-limit)](https://www.npmjs.com/package/dsh-plugin-continue-on-limit)
-![license](https://img.shields.io/badge/license-MIT-blue)
+![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![tests](https://img.shields.io/badge/tests-61%20passing-brightgreen)
 ![node](https://img.shields.io/badge/node-%3E%3D22-informational)
 
@@ -367,4 +367,4 @@ cordis.patch.yml 组合声明
 
 ## License
 
-[MIT](./LICENSE) © 2026 Rina
+[Apache-2.0](./LICENSE) © 2026 Rina

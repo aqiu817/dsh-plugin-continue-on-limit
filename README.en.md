@@ -10,7 +10,7 @@ finish reason and issues an ordinary next-turn follow-up through
 opt-out. No client half, no React slot, no dependency on any UI snapshot field.
 
 [![npm](https://img.shields.io/npm/v/dsh-plugin-continue-on-limit)](https://www.npmjs.com/package/dsh-plugin-continue-on-limit)
-![license](https://img.shields.io/badge/license-MIT-blue)
+![license](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![tests](https://img.shields.io/badge/tests-61%20passing-brightgreen)
 ![node](https://img.shields.io/badge/node-%3E%3D22-informational)
 
@@ -402,4 +402,4 @@ hardest to observe from an integration environment.
 
 ## License
 
-[MIT](./LICENSE) © 2026 Rina
+[Apache-2.0](./LICENSE) © 2026 Rina
